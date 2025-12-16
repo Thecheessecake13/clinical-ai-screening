@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chest X-ray Analysis</title>
+</head>
+<body>
+    <h2>Clinical Chest X-ray Inference</h2>
+
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <br><br>
+        <button type="submit">Upload & Analyze</button>
+    </form>
+</body>
+</html>

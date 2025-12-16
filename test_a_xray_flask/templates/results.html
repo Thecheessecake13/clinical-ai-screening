@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+    <h2>Inference Results</h2>
+
+    <p><strong>Top Predicted Class:</strong> {{ top_class }}</p>
+    <p>Preprocessing Time: {{ preprocess_ms }} ms</p>
+    <p>Inference Time: {{ inference_ms }} ms</p>
+
+    <h3>Pathology Probabilities</h3>
+    <table border="1">
+        <tr>
+            <th>Pathology</th>
+            <th>Probability</th>
+        </tr>
+        {% for k, v in predictions.items() %}
+        <tr>
+            <td>{{ k }}</td>
+            <td>{{ "%.3f"|format(v) }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h3>Explainability Heatmap</h3>
+    <img src="/{{ heatmap_path }}" width="224">
+
+    <br><br>
+    <a href="/">Analyze another image</a>
+</body>
+</html>
