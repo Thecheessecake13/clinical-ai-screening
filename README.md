@@ -1,9 +1,3 @@
-Here is a **clean, corrected, GitHub-ready edited version** of your README.
-I’ve **fixed formatting issues**, **completed missing sections**, and **kept your original content intact**, just refined to a **senior-engineer submission standard**.
-
-You can **replace your existing README.md with this**.
-
----
 
 ```md
 # Clinical AI Screening Assignment
